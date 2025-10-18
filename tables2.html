@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Дві таблиці</title>
+<style>
+  table { border-collapse: collapse; margin: 20px; text-align: center; }
+  td { border: 2px solid brown; padding: 10px; }
+
+  .header1 { background: #1e3f91; color: orange; height: 50px; text-align: left}
+  .menu1 { background: #fcecd2; font-weight: bold; }
+  .side1 { background: #1e3f91; color: white; width: 100px; height: 150px; vertical-align: top; }
+  .content1 { background: #fcecd2; text-align: left; vertical-align: top; width: 100px; height: 150px; }
+
+  .header2 { background: #143d00; color: #e8c844; }
+  .content2 { background: #e7e8d2; vertical-align: top; }
+  .menu2 { background: #c5ba2a; vertical-align: center; height: 150px;}
+  .footer2 {background: #143d00; color: #e8c844; height: 7px}
+
+  .header3 { background: #77557f; color: #270d29; }
+  .content3 { background: #fff3c5; vertical-align: top;  width: 100px; height: 150px;}
+  .menu3 { background: #c1a2db; vertical-align: top; }
+  .side2 { background: #2c0d46; color: #f9efce;}
+</style>
+</head>
+<body>
+
+<table>
+  <tr><td colspan="5" class="header1">ШАПКА</td></tr>
+  <tr>
+    <td class="menu1">МЕНЮ</td><td class="menu1">МЕНЮ</td>
+    <td class="menu1">МЕНЮ</td><td class="menu1">МЕНЮ</td>
+    <td class="menu1">МЕНЮ</td>
+  </tr>
+  <tr>
+    <td class="side1">НОВОСТИ</td>
+    <td colspan="4" class="content1">КОНТЕНТ</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2" class="header2">ШАПКА</td>
+    <td class="menu2" rowspan="2">МЕНЮ</td>
+  </tr>
+  <tr>
+    <td class="content2">КОНТЕНТ</td>
+    
+  </tr>
+  <tr>
+    <td colspan="3" class="footer2">НИЗ САЙТА</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <td class="side2" rowspan="3">НОВОСТИ</td>
+        <td colspan="5" class="header3">ШАПКА</td></tr>
+    <tr>
+      <td class="menu3">МЕНЮ</td>
+      
+    </tr>
+    <tr>
+     
+      <td colspan="4" class="content3">КОНТЕНТ</td>
+    </tr>
+  </table>
+
+</body>
+</html>
